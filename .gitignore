@@ -1,0 +1,40 @@
+﻿# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.db
+*.opendb
+
+# Папки сборки
+Debug/
+Release/
+x64/
+x86/
+build/
+
+# Временные файлы
+*.tmp
+*.log
+*.cache
+
+# Библиотеки (они должны быть вне репозитория)
+glm/
+includes/glm/
+
+# CMake мусор
+cmake/
+CMakeLists.txt
+*.cmake
+
+# Документация
+doc/
+*.pdf
+*.png
+*.doxy
+
+# Временные файлы
+~$*
